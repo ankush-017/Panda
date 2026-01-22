@@ -11,5 +11,5 @@ df = pd.DataFrame(data)
 
 # .drop(columns["column_name"],inplace=True)
 
-df.drop(columns=["Adress"],inplace=True)
+df.drop(columns=["Adress"],inplace=True) # permanent delete
 print(df)
